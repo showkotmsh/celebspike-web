@@ -41,6 +41,14 @@ export const metadata: Metadata = {
     title: 'Celebspike | Celebrity News & Trending Stories',
     description:
       'Celebspike brings you the latest celebrity news, entertainment updates, trending stories and exclusive coverage.',
+    images: [
+      {
+        url: 'https://www.celebspike.com/og-default.png',
+        width: 1200,
+        height: 630,
+        alt: 'Celebspike — Celebrity News & Trending Stories',
+      },
+    ],
   },
 
   twitter: {
@@ -48,6 +56,7 @@ export const metadata: Metadata = {
     title: 'Celebspike | Celebrity News & Trending Stories',
     description:
       'Celebspike brings you the latest celebrity news, entertainment updates, trending stories and exclusive coverage.',
+    images: ['https://www.celebspike.com/og-default.png'],
   },
 }
 
