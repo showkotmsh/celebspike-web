@@ -671,7 +671,7 @@ export default async function BlogPost({
               />
 
             </div>
-            {post.mainImage.caption && (<figcaption className="mt-3 text-center text-xs leading-5 text-zinc-500">{post.mainImage.caption})}</figcaption>
+            {post.mainImage.caption && (<figcaption className="mt-3 text-center text-xs leading-5 text-zinc-500">{post.mainImage.caption}</figcaption>)}
 
           </section>
         )}
