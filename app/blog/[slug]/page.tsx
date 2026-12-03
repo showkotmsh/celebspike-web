@@ -52,7 +52,7 @@ const postQuery = `
 
     mainImage {
       asset,
-      alt
+      alt, caption
     },
 
     "author": author->{
@@ -114,7 +114,8 @@ export async function generateMetadata({
         .width(1200)
         .height(630)
         .url()
-    : undefined
+    : 'https://www.celebspike.com/og-default.png'
+  const imageAlt = post.mainImage?.asset ? post.mainImage?.alt || post.title : 'Celebspike — Celebrity News & Trending Stories'
 
   return {
     title: post.seoTitle || post.title,
@@ -139,20 +140,16 @@ export async function generateMetadata({
       publishedTime:
         post.publishedAt,
 
-      images: image
-        ? [
-            {
+      images: [
+                    {
               url: image,
               width: 1200,
               height: 630,
 
-              alt:
-                post.mainImage?.alt ||
-                post.title,
+              alt: imageAlt,
             },
           ]
-        : undefined,
-    },
+            },
 
     twitter: {
       card: 'summary_large_image',
@@ -163,9 +160,7 @@ export async function generateMetadata({
 
       description,
 
-      images: image
-        ? [image]
-        : undefined,
+      images: [image],
     },
   }
 }
@@ -676,6 +671,7 @@ export default async function BlogPost({
               />
 
             </div>
+            {post.mainImage.caption && (<figcaption className="mt-3 text-center text-xs leading-5 text-zinc-500">{post.mainImage.caption})}</figcaption>
 
           </section>
         )}
