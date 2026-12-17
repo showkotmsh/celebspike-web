@@ -648,6 +648,23 @@ export default async function Home() {
             <p className="mt-4 text-xs text-zinc-600">
               Celebrity news, entertainment and trending stories.
             </p>
+            <nav className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs text-zinc-500">
+              <a href="/about" className="transition hover:text-white">
+                About
+              </a>
+              <a href="/contact" className="transition hover:text-white">
+                Contact
+              </a>
+              <a
+                href="/privacy-policy"
+                className="transition hover:text-white"
+              >
+                Privacy Policy
+              </a>
+              <a href="/disclaimer" className="transition hover:text-white">
+                Disclaimer
+              </a>
+            </nav>
 
           </div>
 
